@@ -1,4 +1,4 @@
-# SortArrsy-Builtin
+# SortArray-Builtin
 
 package arrays;
 
